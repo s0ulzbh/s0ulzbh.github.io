@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>s0ulzbh — links</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: playful, confident creator page — short and punchy
+   IDEA: a glowing soul/wisp floating over a deep cobalt night — the "soul" in s0ulzbh
+   PICTURE: large layered SVG wisp with face, drifting slowly, orbiting sparks
+   COLOUR and TYPE: cobalt field, cream ink, hot coral accent; Unbounded name + Space Grotesk
+   LAYOUT: single centered phone-width column: wisp, name, links, footer */
+:root{color-scheme:light dark;
+  --bg2:#3a1630;
+  --ink:#fff4f8;
+  --soft:rgba(255,244,248,.86);
+  --card:light-dark(rgba(255,244,248,.92),rgba(40,14,34,.82));
+  --cardink:light-dark(#3a1630,#fff4f8);
+  --coral:#ff4d6d;
+  --line:light-dark(rgba(58,22,48,.12),rgba(255,244,248,.16));
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{margin:0;background:#e8a9be;color:var(--ink);font:16px/1.55 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
+.bg{position:fixed;inset:0;z-index:-2;background:url(bg.gif) center/cover no-repeat}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(58,22,48,.35) 0%,rgba(58,22,48,.55) 55%,rgba(30,10,26,.8) 100%)}
+.link{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+h1,.tag{text-shadow:0 2px 14px rgba(30,10,26,.6)}
+main{max-width:520px;margin:0 auto;padding:clamp(36px,8vh,80px) 18px 40px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hero{width:min(300px,72vw);aspect-ratio:1;position:relative}
+.hero svg{width:100%;height:100%;overflow:visible}
+.float{animation:drift 6s ease-in-out infinite;transform-origin:50% 60%}
+.spin{animation:orbit 18s linear infinite;transform-origin:150px 150px}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.float,.spin{animation:none}}
+.pfp{width:132px;height:132px;border-radius:50%;object-fit:cover;box-shadow:0 14px 34px rgba(30,10,26,.5);margin-bottom:10px}
+h1{font:800 clamp(34px,9vw,48px)/1.05 Unbounded,system-ui,sans-serif;margin:8px 0 6px;letter-spacing:-.01em;text-wrap:balance}
+.tag{margin:0 0 28px;color:var(--soft);font-size:16px}
+ul{list-style:none;margin:0;padding:0;width:100%;display:grid;gap:14px}
+.link{display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 12px 10px 10px;border-radius:20px;background:var(--card);color:var(--cardink);text-decoration:none;font-weight:600;font-size:17px;box-shadow:0 6px 0 var(--bg2),0 14px 30px rgba(5,10,40,.28);border:1px solid var(--line);transition:transform .15s ease,box-shadow .15s ease}
+.link:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--bg2),0 18px 34px rgba(5,10,40,.34)}
+.link:active{transform:translateY(3px);box-shadow:0 2px 0 var(--bg2),0 8px 18px rgba(5,10,40,.28)}
+.link:focus-visible,.copy:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.ic{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:#fff}
+.ic svg{width:24px;height:24px}
+.txt{flex:1;text-align:left;display:flex;flex-direction:column;line-height:1.25}
+.txt small{font-weight:400;font-size:13px;opacity:.68}
+.arrow{flex:none;width:20px;height:20px;opacity:.5}
+.np{font:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:12px;min-height:52px;margin:10px 0 24px;padding:8px 18px 8px 14px;border-radius:999px;background:rgba(30,10,26,.55);border:1px solid rgba(255,244,248,.25);color:var(--ink);text-decoration:none;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.np:hover{background:rgba(30,10,26,.7)}
+.np:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.np-t{display:flex;flex-direction:column;text-align:left;line-height:1.2;font-weight:600;font-size:15px}
+.np-t small{font-weight:400;font-size:13px;opacity:.75}
+.eq{display:flex;align-items:flex-end;gap:3px;height:20px}
+.eq i{width:4px;height:100%;border-radius:2px;background:#4fd8e8;animation:eq 1s ease-in-out infinite;transform-origin:bottom}
+.eq i:nth-child(2){animation-delay:-.4s}.eq i:nth-child(3){animation-delay:-.7s}.eq i:nth-child(4){animation-delay:-.2s}
+@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.eq i{animation:none;transform:scaleY(.6)}}
+.eq i{animation-play-state:paused}.np.on .eq i{animation-play-state:running}
+.player{width:min(360px,100%);aspect-ratio:16/9;margin:-10px 0 26px;border-radius:16px;overflow:hidden;box-shadow:0 14px 34px rgba(30,10,26,.5)}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.row{display:flex;justify-content:center;gap:clamp(18px,6vw,30px);width:auto}
+.soc{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;transition:transform .15s ease}
+.soc img{width:44px;height:44px;display:block}
+.soc:hover{transform:translateY(-3px) scale(1.08)}
+.soc:focus-visible{outline:3px solid var(--coral);outline-offset:4px}
+.footer{margin-top:32px;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--soft);font-size:14px}
+.copy{min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid rgba(255,247,234,.45);background:transparent;color:var(--ink);font:600 15px "Space Grotesk",system-ui,sans-serif;cursor:pointer}
+.copy:hover{background:rgba(255,247,234,.1)}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<main>
+  <img class="pfp" src="pfp.jpg" alt="s0ulzbh profile picture" width="132" height="132">
+  <h1>s0ulzbh</h1>
+
+  <button class="np" id="np" type="button" aria-expanded="false">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="np-t"><small>Tap to play</small>sedated · jaydes</span>
+    <svg class="arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 7v10l8-5z"/></svg>
+  </button>
+  <div class="player" id="player" hidden></div>
+
+  <ul id="links" class="row"></ul>
+
+</main>
+
+<script>
+{
+  const icons = {
+    tiktok: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.4v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.4 6.4 0 1 0 5.4 6.3V8.6a7.9 7.9 0 0 0 4.4 1.4V6.6a4.5 4.5 0 0 1-4.4-4.6z"/></svg>',
+    youtube: '<svg viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M6 4.5h12A4.5 4.5 0 0 1 22.5 9v6a4.5 4.5 0 0 1-4.5 4.5H6A4.5 4.5 0 0 1 1.5 15V9A4.5 4.5 0 0 1 6 4.5zm3.8 4v7l6-3.5z"/></svg>',
+    discord: '<svg viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M19.3 5.4A16.6 16.6 0 0 0 15.2 4l-.5 1.1a15.4 15.4 0 0 0-5.4 0L8.8 4a16.6 16.6 0 0 0-4.1 1.4C2.1 9.3 1.4 13.1 1.7 16.8a16.7 16.7 0 0 0 5.1 2.6l1.1-1.8-1.8-.9.4-.3a11.9 11.9 0 0 0 11 0l.4.3-1.8.9 1.1 1.8a16.7 16.7 0 0 0 5.1-2.6c.4-4.3-.6-8-3-11.4zM8.7 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>'
+  };
+  const links = [
+    {key:'tiktok',  label:'TikTok',  sub:'@s0ulzbh',             url:'https://www.tiktok.com/@s0ulzbh', bg:'#111111'},
+    {key:'youtube', label:'YouTube', sub:'Watch the latest videos', url:'https://www.youtube.com/@8j4p', bg:'#e62117'},
+    {key:'discord', label:'Discord', sub:'Join the community',    url:'https://discord.gg/aUHDVAE83', bg:'#5865f2'}
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const arrow = '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>';
+  document.getElementById('links').innerHTML = links.map(l =>
+    `<li><a class="soc" href="${esc(l.url)}" target="_blank" rel="noopener" aria-label="${esc(l.label)}" title="${esc(l.label)}"><img src="ic-${l.key}.png" alt="" width="44" height="44"></a></li>`).join('');
+
+
+  // ===== SONG: paste the YouTube video link here =====
+  const SONG_URL = 'PASTE_YOUTUBE_LINK_HERE';
+  const vid = (SONG_URL.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})/) || [])[1];
+  const np = document.getElementById('np'), pl = document.getElementById('player');
+  np.addEventListener('click', () => {
+    const open = pl.hidden;
+    if (open) {
+      if (!vid) { np.querySelector('small').textContent = 'Song link not set yet'; return; }
+      pl.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1" title="sedated by jaydes" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
+    } else { pl.innerHTML = ''; }
+    pl.hidden = !open; np.classList.toggle('on', open); np.setAttribute('aria-expanded', open);
+    np.querySelector('small').textContent = open ? 'Now playing · tap to close' : 'Tap to play';
+  });
+}
+</script>
+</body>
+</html>
